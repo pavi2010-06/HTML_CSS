@@ -1,0 +1,52 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #fde2e4, #fad2e1, #bee1e6);
+}
+
+.card {
+    width: 330px;
+    padding: 25px;
+    background: #ffffffcc;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8px);
+}
+
+.name {
+    font-size: 28px;
+    color: #ff8fab;
+    margin-bottom: 5px;
+}
+
+.role {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffb3c6;
+    margin-bottom: 15px;
+}
+
+.bio {
+    font-size: 14px;
+    color: #777;
+    padding: 0 10px;
+    margin-bottom: 20px;
+}
+
+.socials a {
+    text-decoration: aquamarine;
+    font-size: 20px;
+    margin: 0 10px;
+    transition: transform 0.2s ease;
+}
+
+.socials a:hover {
+    transform: scale(1.2);
+}
